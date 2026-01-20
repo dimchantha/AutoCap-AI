@@ -1,0 +1,8 @@
+{
+  "name": "AutoCap AI by Chantha",
+  "description": "A high-performance video captioning tool that uses Gemini's multimodal capabilities to automatically generate and sync captions for your videos with one-click SRT export.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
